@@ -60,7 +60,7 @@ https://kadai04-weather.vercel.app/
 
 ## ⑦フリー項目（感想、シェアしたいこと等なんでも）
 - [感想]
-  - 出張でかなりのハードスケジュールでした(;_;)初めてVercelにデプロイしてみたのはチャレンジでした。リアルタイムで参加できなくて寂しかったです。。。今週乗り越えよう！
+  - 出張でかなりのハードスケジュールでした(;_;)初めてVercelにデプロイしてみたのはチャレンジでした。リアルタイムで参加できなくて寂しかったです。。。今週乗り越えよう！みなさんの課題を見て、Googleの地図を埋め込んで駅から何分とか視覚的なイメージを持てる機能や先方のオフィスから近いお店を提案する機能を追加したいと思いました。
 - [参考記事]
   - 1. [Google Places API（New）ドキュメント](https://developers.google.com/maps/documentation/places/web-service/overview)
   - 2. [ホットペッパーグルメ グルメサーチAPI リファレンス](https://webservice.recruit.co.jp/doc/hotpepper/reference.html)
