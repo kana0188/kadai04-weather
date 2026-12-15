@@ -1,6 +1,6 @@
 "use client";
 
-import { LayoutGrid, MapPinOff, Pencil, RotateCcw, SearchX, Table2, WifiOff } from "lucide-react";
+import { LayoutGrid, ListOrdered, MapPinOff, Pencil, RotateCcw, SearchX, Table2, WifiOff } from "lucide-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
@@ -8,7 +8,7 @@ import { budgetLabel, getPreference, timeSlotLabel } from "@/data/options";
 import { getScene } from "@/data/scenes";
 import { ApiRequestError, requestSearch } from "@/lib/apiClient";
 import { fromSearchParams, toSearchParams } from "@/lib/validation";
-import type { QuerySummary, SearchResponse } from "@/types/api";
+import type { ApiMode, QuerySummary, SearchResponse } from "@/types/api";
 import type { SearchInput } from "@/types/search";
 import { ComparisonTable } from "./ComparisonTable";
 import { EmptyState, primaryButtonClass, secondaryButtonClass } from "./EmptyState";
@@ -104,6 +104,40 @@ function CriteriaPanel({ query }: { query: QuerySummary }) {
         </div>
       )}
     </aside>
+  );
+}
+
+/** 並び順の理由（どういう基準で順位を付けたか） */
+function SortExplanation({ mode }: { mode: ApiMode }) {
+  const items =
+    mode === "live"
+      ? [
+          "「必須」にした条件を満たしていると確認できたお店を最優先にしています。",
+          "次に、こだわり条件・ご予算・時間帯・人数などのうち、満たしていると確認できた項目の多い順に並べています。",
+          "ジャンルなど、ご希望のキーワードに合うお店を少し優先しています。",
+          "確認できた項目の数が同じ場合は、店舗情報の取得元（ホットペッパーグルメなど）の検索結果の順番のままです。",
+        ]
+      : [
+          "「今回の選定基準」に表示している、シーンごとに重視する観点の比重と、各店舗の特徴から計算した「シーン適合度」の高い順に並べています。",
+          "ご希望の条件やキーワードに合うと確認できたお店は加点し、合わないと確認できたお店は減点しています。",
+        ];
+  return (
+    <section aria-labelledby="sort-explanation" className="rounded-sm border border-line bg-surface px-5 py-4">
+      <h2 id="sort-explanation" className="flex items-center gap-2 font-serif text-sm font-medium text-forest">
+        <ListOrdered className="size-4" strokeWidth={1.6} aria-hidden />
+        並び順について
+      </h2>
+      <ol className="mt-2 list-decimal space-y-1 pl-5 text-[13px] leading-relaxed text-ink/90">
+        {items.map((t) => (
+          <li key={t}>{t}</li>
+        ))}
+      </ol>
+      {mode === "live" && (
+        <p className="mt-2 text-xs leading-relaxed text-caution">
+          口コミ評価の高さや人気は並び順に使っていません。そのため、口コミが少ないお店や、口コミ評価が未確認のお店が上位になることがあります。
+        </p>
+      )}
+    </section>
   );
 }
 
@@ -296,6 +330,8 @@ function ResultBody({
                 ))}
               </div>
             </div>
+
+            <SortExplanation mode={data.mode} />
 
             {view === "cards" ? (
               <div className="space-y-8">
