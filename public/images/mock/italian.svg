@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="32%" r="60%">
+      <stop offset="0%" stop-color="#ffe9c9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffe9c9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#c98f6b"/>
+  <rect y="430" width="800" height="170" fill="#8e5d42"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <rect y="430" width="800" height="170" fill="#8e5d42"/>
+  <rect x="90" y="80" width="190" height="230" rx="4" fill="#f4e3c8"/>
+  <path d="M90 80 h190 v40 h-190z" fill="#33443b"/>
+  <path d="M90 120 q16 18 32 0" fill="#33443b"/><path d="M122 120 q16 18 32 0" fill="#33443b"/><path d="M154 120 q16 18 32 0" fill="#33443b"/><path d="M186 120 q16 18 32 0" fill="#33443b"/><path d="M218 120 q16 18 32 0" fill="#33443b"/><path d="M250 120 q16 18 32 0" fill="#33443b"/>
+  <path d="M520 90 C560 140 600 150 660 160" fill="none" stroke="#4f5f3c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="560" cy="128" rx="14" ry="6" fill="#6f7d4c" transform="rotate(-20 560 128)"/><ellipse cx="590" cy="146" rx="14" ry="6" fill="#6f7d4c" transform="rotate(-20 590 146)"/><ellipse cx="622" cy="154" rx="14" ry="6" fill="#6f7d4c" transform="rotate(-20 622 154)"/><ellipse cx="645" cy="150" rx="14" ry="6" fill="#6f7d4c" transform="rotate(-20 645 150)"/>
+  <circle cx="604" cy="170" r="6" fill="#2f3a2a"/><circle cx="574" cy="160" r="5" fill="#2f3a2a"/>
+  <rect x="120" y="398" width="560" height="26" rx="3" fill="#f6efe2"/>
+  <path d="M120 404 h560" stroke="#c94f3d" stroke-width="3" stroke-dasharray="14 10"/>
+  <ellipse cx="380" cy="392" rx="90" ry="18" fill="#fbf7ef" stroke="#d9cbb3" stroke-width="2"/>
+  <path d="M320 388 q20 -26 60 -24 q44 2 60 24 q-60 12 -120 0z" fill="#e8c27b"/>
+  <path d="M336 384 q18 -14 40 -12 M360 380 q18 -16 44 -10 M352 372 q30 -8 56 6" fill="none" stroke="#d1a35a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="372" cy="376" r="6" fill="#c0392b"/><circle cx="396" cy="372" r="5" fill="#c0392b"/>
+  <path d="M556 260 h24 v40 q14 10 14 30 v62 h-52 v-62 q0 -20 14 -30z" fill="#2f4a34"/>
+  <rect x="548" y="330" width="44" height="30" fill="#f4e3c8"/>
+  <path d="M230 340 q0 30 18 38 q18 -8 18 -38z" fill="#f8efe2" stroke="#7a5a45" stroke-width="2"/>
+  <line x1="248" y1="378" x2="248" y2="396" stroke="#7a5a45" stroke-width="2"/>
+</svg>

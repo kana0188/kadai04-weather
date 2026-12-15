@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="32%" r="60%">
+      <stop offset="0%" stop-color="#fff2d6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#fff2d6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#e6dccb"/>
+  <rect y="430" width="800" height="170" fill="#c9b89c"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <rect y="300" width="800" height="130" fill="#33443b"/>
+  <rect x="460" y="90" width="210" height="150" rx="3" fill="#2d302b" stroke="#8b6f4e" stroke-width="8"/>
+  <path d="M490 130 h70 M490 160 h120 M490 190 h90 M490 214 h50" fill="none" stroke="#e8e2d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M600 124 q10 -10 20 0 q-10 10 -20 0z" fill="#e8e2d4"/>
+  <line x1="230" y1="0" x2="230" y2="120" stroke="#33443b" stroke-width="1.5"/>
+  <path d="M196 147.2 Q230 106.4 264 147.2 Z" fill="#33443b"/>
+  <ellipse cx="230" cy="148.9" rx="18.700000000000003" ry="6.12" fill="#ffe6b0" opacity="0.9"/>
+  <ellipse cx="230" cy="208.4" rx="88.4" ry="54.400000000000006" fill="#ffe6b0" opacity="0.08"/>
+  <line x1="380" y1="0" x2="380" y2="90" stroke="#33443b" stroke-width="1.5"/>
+  <path d="M352 112.4 Q380 78.8 408 112.4 Z" fill="#33443b"/>
+  <ellipse cx="380" cy="113.8" rx="15.400000000000002" ry="5.04" fill="#ffe6b0" opacity="0.9"/>
+  <ellipse cx="380" cy="162.8" rx="72.8" ry="44.800000000000004" fill="#ffe6b0" opacity="0.08"/>
+  <ellipse cx="300" cy="400" rx="150" ry="14" fill="#8b6f4e"/>
+  <line x1="300" y1="410" x2="300" y2="520" stroke="#5a4633" stroke-width="6"/>
+  <line x1="250" y1="530" x2="350" y2="530" stroke="#5a4633" stroke-width="6" stroke-linecap="round"/>
+  <path d="M520 360 v-60 a30 30 0 0 1 60 0 v60" fill="none" stroke="#5a4633" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="550" cy="380" rx="44" ry="10" fill="#5a4633"/>
+  <path d="M514 384 l-14 130 M586 384 l14 130 M530 388 l-6 120 M570 388 l6 120" fill="none" stroke="#5a4633" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M250 330 h18 v24 q10 8 10 22 v20 h-38 v-20 q0 -14 10 -22z" fill="#5b1f2a"/>
+  <path d="M310 360 q0 26 14 30 q14 -4 14 -30z" fill="#f6f1e8" stroke="#8b7a60" stroke-width="2"/>
+  <ellipse cx="370" cy="394" rx="28" ry="7" fill="#f7f3ec" stroke="#cfc4b0" stroke-width="1.5"/>
+</svg>

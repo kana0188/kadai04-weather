@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="32%" r="60%">
+      <stop offset="0%" stop-color="#f2c88f" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f2c88f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#24282a"/>
+  <rect y="430" width="800" height="170" fill="#1b1e20"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <rect x="140" y="60" width="520" height="70" fill="#2f3437" stroke="#5a5f61" stroke-width="2"/>
+  <line x1="180" y1="70" x2="180" y2="120" stroke="#41474a" stroke-width="2"/><line x1="260" y1="70" x2="260" y2="120" stroke="#41474a" stroke-width="2"/><line x1="340" y1="70" x2="340" y2="120" stroke="#41474a" stroke-width="2"/><line x1="420" y1="70" x2="420" y2="120" stroke="#41474a" stroke-width="2"/><line x1="500" y1="70" x2="500" y2="120" stroke="#41474a" stroke-width="2"/><line x1="580" y1="70" x2="580" y2="120" stroke="#41474a" stroke-width="2"/>
+  <path d="M330 300 q-20 -30 0 -60 q20 -30 0 -60 M400 300 q-20 -30 0 -60 q20 -30 0 -60 M470 300 q-20 -30 0 -60 q20 -30 0 -60" fill="none" stroke="#8e8a84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <rect x="120" y="330" width="560" height="60" rx="4" fill="#4a4f52"/>
+  <rect x="120" y="330" width="560" height="10" fill="#6a7073"/>
+  <rect x="100" y="390" width="600" height="40" fill="#8b6f4e"/>
+  <ellipse cx="360" cy="330" rx="56" ry="10" fill="#8c4b32"/>
+  <path d="M312 328 q48 -24 96 0" fill="#a85c3d"/>
+  <ellipse cx="440" cy="330" rx="14" ry="6" fill="#d9b36b"/><ellipse cx="470" cy="330" rx="14" ry="6" fill="#d9b36b"/><ellipse cx="500" cy="330" rx="14" ry="6" fill="#d9b36b"/>
+  <path d="M560 300 l40 -50 M570 306 l40 -50" fill="none" stroke="#c9ccce" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="540" y="296" width="34" height="14" rx="2" fill="#c9ccce" transform="rotate(-50 557 303)"/>
+  <ellipse cx="400" cy="200" rx="260" ry="90" fill="#f2c88f" opacity="0.06"/>
+</svg>
