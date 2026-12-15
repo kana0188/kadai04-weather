@@ -60,7 +60,7 @@ https://kadai04-weather.vercel.app/
 
 ## ⑦フリー項目（感想、シェアしたいこと等なんでも）
 - [感想]
-  - 出張でかなりのハードスケジュールでした！初めてVercelにデプロイしてみたのもチャレンジでした。
+  - 出張でかなりのハードスケジュールでした(;_;)初めてVercelにデプロイしてみたのはチャレンジでした。リアルタイムで参加できなくて寂しかったです。。。今週乗り越えよう！
 - [参考記事]
   - 1. [Google Places API（New）ドキュメント](https://developers.google.com/maps/documentation/places/web-service/overview)
   - 2. [ホットペッパーグルメ グルメサーチAPI リファレンス](https://webservice.recruit.co.jp/doc/hotpepper/reference.html)
